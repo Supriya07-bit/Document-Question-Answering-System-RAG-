@@ -1,0 +1,31 @@
+[project]
+name = "rag-project"
+version = "0.1.0"
+description = "Document Question Answering System Using RAG"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    #core app
+    "streamlit",
+    "python-dotenv",
+    #langchain core
+    "langchain==0.1.16",
+    "langchain-community",
+    "langchain-openai",
+    "langchain-huggingface",
+    #OpenAI
+    "openai",
+    #Embeddings
+    "sentence-transformers",
+    "transformers",
+    "torch",
+    #vectoe store
+    "faiss-cpu",
+    #PDF processing
+    "unstructured",
+    "pi-heif",
+    "unstructured[pdf]",
+    "pdfminer-six",
+    #optional
+    "tiktoken",
+    "unstructured-inference>=1.1.1",
+]
